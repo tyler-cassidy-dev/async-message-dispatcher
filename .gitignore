@@ -1,0 +1,14 @@
+/target/
+/.mvn-cache/
+/data/
+*.mv.db
+*.trace.db
+*.lock.db
+.idea/
+*.iml
+out/
+Thumbs.db
+Desktop.ini
+.DS_Store
+.env
+*.log

@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/dispatcher
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+  mvc:
+    problemdetails:
+      enabled: true
+
+dispatcher:
+  worker-enabled: true
+  poll-interval: 500ms
+  batch-size: 20
+  max-attempts: 3
+  initial-retry-delay: 2s
+  backoff-multiplier: 2
+  max-retry-delay: 30s
+  processing-timeout: 60s
+  provider-latency: 250ms
